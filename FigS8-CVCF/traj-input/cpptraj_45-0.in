@@ -1,0 +1,11 @@
+parm model.prmtop
+
+trajin 45-0_15.cdf
+trajin 45-0_15Bu.cdf
+
+autoimage :1-528
+rms first :1-528@CA,C,N,O
+
+trajout ./traj-out/45-0.nc netcdf nobox
+
+run

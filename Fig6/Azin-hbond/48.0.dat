@@ -1,0 +1,12 @@
+Found 10 hbonds.
+donor 		 acceptor 	 occupancy
+LYS112-Side 	 GLU548-Main 	 14.00%
+ARG135-Side 	 GLU493-Side 	 52.67%
+LYS131-Side 	 GLU490-Side 	 8.00%
+ARG135-Side 	 GLU490-Side 	 110.00%
+LYS112-Side 	 GLU548-Side 	 18.00%
+LYS132-Side 	 GLU493-Side 	 1.33%
+LYS132-Side 	 GLU490-Side 	 40.67%
+SER109-Side 	 GLU548-Side 	 12.67%
+SER109-Main 	 GLU548-Side 	 8.67%
+GLN107-Side 	 GLU548-Side 	 7.33%

@@ -1,0 +1,36 @@
+ATOM      1  H   FIL T   3      58.162  42.872  52.890        2.34              
+ATOM      2  H   FIL T   3      58.235  42.531  53.827        2.62              
+CONECT    1    2
+ATOM      3  H   FIL T   3      58.621  42.114  54.360        2.83              
+CONECT    2    3
+ATOM      4  H   FIL T   3      59.485  41.658  54.408        2.83              
+CONECT    3    4
+ATOM      5  H   FIL T   3      60.422  41.401  54.467        2.86              
+CONECT    4    5
+ATOM      6  H   FIL T   3      61.298  41.100  54.261        2.92              
+CONECT    5    6
+ATOM      7  H   FIL T   3      61.677  40.829  53.379        2.61              
+CONECT    6    7
+ATOM      8  H   FIL T   3      61.944  40.602  52.451        2.48              
+CONECT    7    8
+ATOM      9  H   FIL T   3      62.157  40.372  51.520        2.52              
+CONECT    8    9
+ATOM     10  H   FIL T   3      62.666  39.769  50.911        2.36              
+CONECT    9   10
+ATOM     11  H   FIL T   3      63.200  39.187  50.297        2.47              
+CONECT   10   11
+ATOM     12  H   FIL T   3      63.986  38.896  49.934        2.42              
+CONECT   11   12
+ATOM     13  H   FIL T   3      64.856  38.800  49.540        2.30              
+CONECT   12   13
+ATOM     14  H   FIL T   3      65.609  38.412  49.009        2.13              
+CONECT   13   14
+ATOM     15  H   FIL T   3      66.170  38.454  48.264        1.84              
+CONECT   14   15
+ATOM     16  H   FIL T   3      66.557  38.463  47.343        1.62              
+CONECT   15   16
+ATOM     17  H   FIL T   3      66.937  38.453  46.437        1.64              
+CONECT   16   17
+ATOM     18  H   FIL T   3      66.832  38.139  45.493        1.60              
+CONECT   17   18
+

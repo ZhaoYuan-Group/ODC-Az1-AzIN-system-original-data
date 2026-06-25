@@ -1,0 +1,98 @@
+| Run on Fri Dec 26 11:54:25 2025
+|
+|Input file:
+|--------------------------------------------------------------
+|mmgbsa
+|&general
+|startfram=1,endfram=200,keep_files=2,verbose=1,netcdf=1,interval=1,
+|/
+|&gb
+|igb=2,saltcon=0.100
+|/
+|&decomp
+|idecomp=1,print_res="1-423,424-548",
+|dec_verbose=1,
+|/
+|
+|
+|
+|
+|--------------------------------------------------------------
+|MMPBSA.py Version=14.0
+|Solvated complex topology file:  ./run/A185H.prmtop
+|Complex topology file:           ./run/com.prmtop
+|Receptor topology file:          ./run/rec.prmtop
+|Ligand topology file:            ./run/az1.prmtop
+|Initial mdcrd(s):                ./run/hou40ns_200.cdf
+|
+|Receptor mask:                  ":1-423"
+|Ligand mask:                    ":424-548"
+|
+|Calculations performed using 200.0 complex frames.
+|
+|Generalized Born ESURF calculated using 'LCPO' surface areas
+|
+|All units are reported in kcal/mole.
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+
+GENERALIZED BORN:
+
+Complex:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+VDWAALS                  -4335.2889               31.9785              2.2612
+EEL                     -36899.0570              225.5636             15.9498
+EGB                     -10185.7089              182.6109             12.9125
+ESURF                      182.4640                2.8554              0.2019
+
+G gas                   -41234.3459              229.5117             16.2289
+G solv                  -10003.2449              181.1876             12.8119
+
+TOTAL                   -51237.5908               88.7388              6.2748
+
+
+Receptor:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+VDWAALS                  -3275.2447               28.4662              2.0129
+EEL                     -28169.6733              142.5322             10.0786
+EGB                      -9011.2936              104.0770              7.3594
+ESURF                      148.2430                2.7242              0.1926
+
+G gas                   -31444.9180              149.1225             10.5446
+G solv                   -8863.0506              102.9212              7.2776
+
+TOTAL                   -40307.9685               79.6631              5.6330
+
+
+Ligand:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+VDWAALS                   -879.7710               15.4081              1.0895
+EEL                      -7696.0113               90.8103              6.4213
+EGB                      -2313.3436               70.6082              4.9928
+ESURF                       60.7951                1.5291              0.1081
+
+G gas                    -8575.7823               90.2785              6.3837
+G solv                   -2252.5485               70.1297              4.9589
+
+TOTAL                   -10828.3308               42.9754              3.0388
+
+
+Differences (Complex - Receptor - Ligand):
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+VDWAALS                   -180.2732                8.8045              0.6226
+EEL                      -1033.3724              112.1296              7.9288
+EGB                       1138.9283              108.8241              7.6950
+ESURF                      -26.5741                1.1707              0.0828
+
+DELTA G gas              -1213.6456              113.6707              8.0377
+DELTA G solv              1112.3541              108.2339              7.6533
+
+DELTA TOTAL               -101.2915               12.0435              0.8516
+
+
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------

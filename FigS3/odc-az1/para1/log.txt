@@ -1,0 +1,63 @@
+FE2D is initialized successfully
+P0: (2.90,23.97)
+Frame
+	Maximum value: 10000
+	Minimum value: 300
+	Average value: 5340.86
+	Median value: 5337.00
+	Maximum probability distribution: 9951.50
+	Distribution count: 98
+Time (ns)
+	Maximum value: 200.00 ns
+	Minimum value: 6.00 ns
+	Average value: 106.82 ns
+	Median value: 106.74 ns
+	Maximum probability distribution: 199.03 ns
+	Distribution count: 98 ns
+P1: (2.20,24.24)
+Frame
+	Maximum value: 2545
+	Minimum value: 60
+	Average value: 438.55
+	Median value: 455.00
+	Maximum probability distribution: 420.33
+	Distribution count: 25
+Time (ns)
+	Maximum value: 50.00 ns
+	Minimum value: 1.00 ns
+	Average value: 8.77 ns
+	Median value: 9.10 ns
+	Maximum probability distribution: 8.41 ns
+	Distribution count: 25 ns
+P2: (2.20,24.04)
+Frame
+	Maximum value: 7811
+	Minimum value: 64
+	Average value: 816.16
+	Median value: 246.00
+	Maximum probability distribution: 180.20
+	Distribution count: 62
+Time (ns)
+	Maximum value: 156.00 ns
+	Minimum value: 1.00 ns
+	Average value: 16.32 ns
+	Median value: 4.92 ns
+	Maximum probability distribution: 3.60 ns
+	Distribution count: 62 ns
+P3: (1.51,24.04)
+Frame
+	Maximum value: 62
+	Minimum value: 1
+	Average value: 31.03
+	Median value: 31.00
+	Maximum probability distribution: 1.30
+	Distribution count: 1
+Time (ns)
+	Maximum value: 1.00 ns
+	Minimum value: 0.00 ns
+	Average value: 0.62 ns
+	Median value: 0.62 ns
+	Maximum probability distribution: 0.03 ns
+	Distribution count: 1 ns
+P(state[0]->state[0])=97.72%	P(state[0]->state[1])=0.39%	
+P(state[1]->state[0])=0.58%	P(state[1]->state[1])=1.30%

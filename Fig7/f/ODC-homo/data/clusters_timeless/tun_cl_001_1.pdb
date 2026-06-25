@@ -1,0 +1,8 @@
+ATOM      1  H   FIL T   1      59.025  43.612  53.650        3.08              
+ATOM      2  H   FIL T   1      58.830  44.017  52.765        2.80              
+CONECT    1    2
+ATOM      3  H   FIL T   1      58.619  44.385  51.902        2.69              
+CONECT    2    3
+ATOM      4  H   FIL T   1      58.887  44.418  51.026        2.57              
+CONECT    3    4
+

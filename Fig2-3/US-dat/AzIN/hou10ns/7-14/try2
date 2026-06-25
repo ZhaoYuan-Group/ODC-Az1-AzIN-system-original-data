@@ -1,0 +1,31 @@
+for ((i=255; i<525; i+=5)); do
+    # 计算温度值（如 250 → 25.0，255 → 25.5）
+    temp=$(echo "scale=1; $i/10" | bc)
+    
+    # 构造文件名（如 25-5_15.dat，26-0_15.dat）
+    if ((i % 10 == 0)); then
+        file="${temp%.0}-0_15.dat"  # 处理 25.0 → 25-0_15.dat
+    else
+        file="${temp//./-}_15.dat"  # 处理 25.5 → 25-5_15.dat
+    fi
+
+    # 检查文件是否存在
+    if [[ -f "$file" ]]; then
+        # 提取数据：后50000行 → 前25000行 → 保存为.dist
+        tail -50000 "$file" > "${temp}.dist_1"
+        head -25000 "${temp}.dist_1" > "${temp}.dist"
+        rm "${temp}.dist_1"  # 删除临时文件
+    else
+        echo "警告：文件 $file 不存在，跳过处理"
+    fi
+done
+
+# 合并所有.dist文件（按空格分隔）
+paste -d " " *.dist > new
+
+# 提取每行的偶数列（第2、4、6...列）
+awk '{a=$2; for(i=4; i<=NF; i+=2) a=a FS $i; print a}' new > new1
+
+# 清理临时文件（可选）
+rm *.dist new
+

@@ -1,0 +1,56 @@
+Caver computation started.
+Settings loaded from:
+H:\ODC-ORN-RAMD\MD\lyp-HN\md\caver_output\5\inputs\config_2026-01-07-15-34.txt
+
+Basic parameters:
+starting_point_coordinates [58.2, 45.706, 51.925]
+probe_radius 0.9
+shell_radius 3.0
+shell_depth 4.0
+frame_weighting_coefficient 1.0
+frame_clustering_threshold 1.0
+
+*** Processing odc-az1-orn.pdb ***
+275 atoms removed from these residues: ASH, GLH, HIE, LYP, ORN.
+63 redundant tunnels removed.
+14 tunnels stored.
+
+Loading tunnels from H:\ODC-ORN-RAMD\MD\lyp-HN\md\caver_output\5\data\tunnels\tunnels_odc-az1-orn.pdb.obj
+Loaded 14 tunnels for odc-az1-orn.pdb.
+14 tunnels successfully loaded.
+
+Computing average surface for 14 tunnels.
+Average surface represented by 14 points.
+Computing distance matrix using weighting_coefficient 1.0.
+Performing average link hierarchical of 14 tunnels clustering to create H:\ODC-ORN-RAMD\MD\lyp-HN\md\caver_output\5\data\tree_.txt.
+Total java memory: 5592 MB.
+Allocating 5392 MB of RAM...
+Maximum allowed cluster-cluster distance matrix size is 51926, in case of memory error in the next computation phase, try to set the parameter murtagh_matrix_size to a lower value in config.txt.
+14 tunnels clustered into 4 clusters using clustering_threshold 3.5.
+
+Leaving only the cheapest tunnel per cluster per snapshot - 4 tunnels kept.
+Statistical analysis of results started.
+Saving summary information.
+Saving profile heat maps.
+Saving tunnel characteristics.
+Saving tunnel-lining residues and atoms.
+275 atoms removed from these residues: ASH, GLH, HIE, LYP, ORN.
+Saving bottlenecks.
+275 atoms removed from these residues: ASH, GLH, HIE, LYP, ORN.
+Saving tunnel profiles.
+Statistical analysis finished.
+Visualizations started.
+Cluster subsampling for visualization: random.
+Visualizations finished.
+
+Finished successfully.
+
+-----------------------------------------------------------------------
+ Thank you for using CAVER, please cite:
+
+ Chovancova, E., Pavelka, A., Benes, P., Strnad, O., Brezovsky, J.,
+ Kozlikova, B., Gora, A., Sustr, V., Klvana, M., Medek, P.,
+ Biedermannova, L., Sochor, J. Damborsky, J. (2012) CAVER 3.0: A Tool
+ for the Analysis of Transport Pathways in Dynamic Protein Structures.
+ PLoS Comput Biol 8: e1002708. doi:10.1371/journal.pcbi.1002708
+-----------------------------------------------------------------------

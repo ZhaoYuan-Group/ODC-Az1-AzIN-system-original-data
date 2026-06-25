@@ -1,0 +1,14 @@
+Found 12 hbonds.
+donor 		 acceptor 	 occupancy
+ARG157-Side 	 ASP433-Side 	 97.35%
+ARG165-Side 	 ASN411-Side 	 31.13%
+GLN98-Side 	 PHE501-Main 	 15.89%
+ARG126-Side 	 GLU473-Side 	 33.77%
+LYS103-Side 	 GLU528-Side 	 41.72%
+THR432-Side 	 GLU118-Side 	 70.20%
+THR432-Main 	 GLU118-Side 	 39.07%
+ARG126-Side 	 GLU470-Side 	 15.23%
+ARG126-Side 	 GLU528-Main 	 27.15%
+ARG165-Side 	 ARG430-Main 	 0.66%
+ARG126-Side 	 GLU528-Side 	 7.28%
+LYS103-Side 	 GLU528-Main 	 3.31%
